@@ -49,7 +49,7 @@ The dashboard provides interactive insights into sales performance, product cate
 
 ---
 
-## 📈 Excel Skills Demonstrated
+## Excel Skills Demonstrated
 
 - Pivot Tables
 - Pivot Charts
